@@ -33,16 +33,16 @@
     "test:graph": "sh -c \"ldconfig -p | grep -q libpq.so.5 || (sudo apt-get update -qq && sudo apt-get install -y -qq libpq5); graph test --version 0.6.0\""
   },
   "devDependencies": {
-    "@assemblyscript/loader": "0.28.20",
+    "@assemblyscript/loader": "0.28.21",
     "@graphprotocol/graph-cli": "0.98.1",
     "@graphprotocol/graph-ts": "0.38.2",
     "@types/node": "24.19.2",
-    "assemblyscript": "0.28.20",
+    "assemblyscript": "0.28.21",
     "bun-types": "1.4.5",
-    "lint-staged": "^17.6.2",
+    "lint-staged": "^17.6.3",
     "matchstick-as": "0.6.0",
-    "oxfmt": "^0.80.0",
-    "oxlint": "^1.95.0",
+    "oxfmt": "^0.81.0",
+    "oxlint": "^1.96.0",
     "typescript": "^7.0.2",
     "wabt": "1.0.39"
   },
