@@ -138,3 +138,8 @@ See the License for the specific language governing permissions and
 limitations under the License.
 
 Copyright (C) 2026 NiftyAndy
+
+## Licensing
+
+Company software uses [Apache License 2.0](LICENSE). See [LICENSING.md](LICENSING.md)
+for file-specific terms, third-party notices, and the separate treatment of content.
